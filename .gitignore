@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Visual Studio Code user settings
+.vscode/
+
+# Webwright generated outputs (exploration artifacts, screenshots, logs)
+outputs/**/explore/
+outputs/**/screenshots/
+outputs/**/*_log.txt
+outputs/**/*.json
